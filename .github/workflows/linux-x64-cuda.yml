@@ -44,7 +44,7 @@ jobs:
   build:
     name: Build and package Linux x64 CUDA
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 240
 
     steps:
       - name: Checkout (including ggml)
